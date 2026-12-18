@@ -119,6 +119,106 @@
     </section>
   </main>
 
+  <!-- SCRAPBOOK EDITOR -->
+  <main id="editorPage" class="page hidden">
+
+    <div class="page-header">
+      <button class="back-button" id="backToLibrary">
+        ← Scrapbook Library
+      </button>
+      <span>♡ My Memory Book</span>
+    </div>
+
+    <section class="editor-heading">
+      <p class="brand">NATHA'S LITTLE STORY</p>
+      <h2 id="editorBookTitle">My First Year</h2>
+      <p class="intro">Every page holds a precious memory.</p>
+    </section>
+
+    <section class="editor-toolbar">
+      <button class="create-button" id="addPage">
+        + Add Page
+      </button>
+      <button class="back-button" id="changeDesign">
+        ✧ Change Design
+      </button>
+    </section>
+
+    <section id="designOptions" class="design-options hidden">
+      <h3>Choose Your Design</h3>
+      <button class="design-option" data-design="classic">
+        Classic Vintage
+      </button>
+      <button class="design-option" data-design="soft">
+        Soft Memories
+      </button>
+      <button class="design-option" data-design="playful">
+        Little Wonders
+      </button>
+    </section>
+
+    <section class="editor-workspace">
+
+      <div class="page-counter">
+        <span id="currentPageLabel">Page 1</span>
+        <span id="totalPageLabel">1 page</span>
+      </div>
+
+      <article id="scrapbookCanvas" class="scrapbook-canvas">
+
+        <p class="canvas-label">A LITTLE MEMORY</p>
+
+        <input
+          type="text"
+          id="pageTitle"
+          class="page-title-input"
+          placeholder="Write your page title..."
+          value="My First Year"
+        >
+
+        <div id="photoArea" class="photo-area">
+          <label class="photo-placeholder">
+            <span>＋</span>
+            <strong>Add a photo</strong>
+            <small>Choose a memory from your device</small>
+            <input
+              type="file"
+              class="photo-input"
+              accept="image/*"
+              multiple
+            >
+          </label>
+        </div>
+
+        <textarea
+          id="pageStory"
+          class="page-story-input"
+          placeholder="Write a little story about this moment..."
+        ></textarea>
+
+        <p class="canvas-footer">With love, Mama & Papa ♡</p>
+
+      </article>
+
+      <div class="page-navigation">
+        <button class="back-button" id="previousPage">
+          ← Previous
+        </button>
+        <button class="back-button" id="nextPage">
+          Next →
+        </button>
+      </div>
+
+    </section>
+
+    <div class="editor-actions">
+      <button class="create-button" id="saveScrapbook">
+        Save Changes
+      </button>
+    </div>
+
+  </main>
+
   <footer>
     Natha's Memory Book · Made with love
   </footer>
