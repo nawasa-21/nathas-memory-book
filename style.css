@@ -1,0 +1,274 @@
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --cream: #F8F5EF;
+  --ivory: #FFFEFB;
+  --beige: #EDE4D6;
+  --milo: #927B60;
+  --brown: #514638;
+  --muted: #978A78;
+  --border: #E8DFD2;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: var(--cream);
+  color: var(--brown);
+}
+
+button {
+  font: inherit;
+}
+
+.app-header {
+  padding: 32px 20px;
+  background: var(--beige);
+  text-align: center;
+}
+
+.brand {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: var(--milo);
+  text-transform: uppercase;
+}
+
+.app-header h1 {
+  font-size: clamp(25px, 5vw, 34px);
+  font-weight: normal;
+  margin: 15px 0 8px;
+}
+
+.app-header p {
+  font-size: 13px;
+  color: #887965;
+  font-style: italic;
+  margin: 0;
+}
+
+.page {
+  max-width: 900px;
+  margin: auto;
+  padding: 28px 20px 90px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.welcome {
+  margin-bottom: 28px;
+}
+
+.welcome h2 {
+  font-size: 22px;
+  font-weight: normal;
+}
+
+.welcome p,
+.intro {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: normal;
+  margin: 30px 0 16px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.menu-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  min-height: 135px;
+  padding: 20px 16px;
+  background: var(--ivory);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  color: var(--brown);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.menu-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 16px rgba(80, 60, 35, 0.07);
+}
+
+.menu-icon {
+  font-size: 26px;
+  margin-bottom: 13px;
+}
+
+.menu-name {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.menu-desc {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.memory-note {
+  margin-top: 30px;
+  padding: 22px;
+  background: var(--beige);
+  border-radius: 14px;
+  text-align: center;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.back-button {
+  background: var(--ivory);
+  color: var(--milo);
+  border: 1px solid #D9CBB8;
+  padding: 10px 17px;
+  border-radius: 22px;
+  cursor: pointer;
+}
+
+.create-button {
+  background: var(--milo);
+  color: white;
+  border: none;
+  padding: 13px 19px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-family: Arial, sans-serif;
+}
+
+.create-button:hover {
+  background: #7C674F;
+}
+
+.scrapbook-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.scrapbook-item {
+  display: block;
+  width: 100%;
+  padding: 0;
+  text-align: left;
+  color: var(--brown);
+  background: var(--ivory);
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.scrapbook-cover {
+  min-height: 250px;
+  margin: 9px;
+  padding: 25px 15px;
+  background: #E9DFCF;
+  border: 1px solid #D6C7B3;
+  outline: 1px solid #D6C7B3;
+  outline-offset: -8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #77664F;
+}
+
+.cover-small {
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.cover-title {
+  font-size: 27px;
+  margin: 22px 0 12px;
+}
+
+.cover-caption {
+  font-size: 12px;
+  font-style: italic;
+}
+
+.scrapbook-info {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 12px 15px 16px;
+}
+
+.scrapbook-info strong {
+  font-size: 15px;
+  font-weight: normal;
+}
+
+.scrapbook-info span {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+footer {
+  padding: 22px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  color: #A39480;
+}
+
+@media (min-width: 650px) {
+  .menu-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .page {
+    padding: 22px 16px 70px;
+  }
+
+  .menu-grid {
+    gap: 10px;
+  }
+
+  .menu-card {
+    min-height: 125px;
+    padding: 16px 13px;
+  }
+
+  .scrapbook-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .scrapbook-cover {
+    min-height: 230px;
+  }
+}
