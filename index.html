@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="theme-color" content="#EDE4D6">
+  <meta name="description" content="A private family memory book for Natha.">
+
+  <title>Natha's Memory Book</title>
+
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <header class="app-header">
+    <div class="brand">OUR LITTLE TREASURE</div>
+    <h1>Natha's Memory Book</h1>
+    <p>Every little moment deserves to be remembered.</p>
+  </header>
+
+  <main id="homePage" class="page">
+    <section class="welcome">
+      <h2>Welcome to Natha's Little World ♡</h2>
+      <p>
+        A special place to keep every smile,
+        every adventure, and every little milestone.
+      </p>
+    </section>
+
+    <h3 class="section-title">Our Memory Collection</h3>
+
+    <section class="menu-grid">
+
+      <button class="menu-card" data-menu="Foto">
+        <span class="menu-icon">📷</span>
+        <span class="menu-name">Foto</span>
+        <span class="menu-desc">Capture a little moment</span>
+      </button>
+
+      <button class="menu-card" data-menu="Upload">
+        <span class="menu-icon">☁️</span>
+        <span class="menu-name">Upload</span>
+        <span class="menu-desc">Add photos and videos</span>
+      </button>
+
+      <button class="menu-card" data-menu="Gallery">
+        <span class="menu-icon">🖼️</span>
+        <span class="menu-name">Gallery</span>
+        <span class="menu-desc">All our precious memories</span>
+      </button>
+
+      <button class="menu-card" data-menu="Scrapbook">
+        <span class="menu-icon">📔</span>
+        <span class="menu-name">Scrapbook</span>
+        <span class="menu-desc">Create beautiful memory books</span>
+      </button>
+
+      <button class="menu-card" data-menu="Polaroid">
+        <span class="menu-icon">📸</span>
+        <span class="menu-name">Polaroid</span>
+        <span class="menu-desc">Simple moments, forever kept</span>
+      </button>
+
+      <button class="menu-card" data-menu="Timeline">
+        <span class="menu-icon">🌿</span>
+        <span class="menu-name">Timeline</span>
+        <span class="menu-desc">Natha's growing journey</span>
+      </button>
+
+      <button class="menu-card" data-menu="Download PDF">
+        <span class="menu-icon">📖</span>
+        <span class="menu-name">Download PDF</span>
+        <span class="menu-desc">Keep memories in a book</span>
+      </button>
+
+    </section>
+
+    <div class="memory-note">
+      "Little moments become the biggest memories."
+      <br>With love, Mama & Papa ♡
+    </div>
+  </main>
+
+  <main id="scrapbookPage" class="page hidden">
+    <div class="page-header">
+      <button class="back-button" id="backHome">← Back</button>
+      <span>♡ Our Memories</span>
+    </div>
+
+    <h2>Scrapbook Library</h2>
+    <p class="intro">
+      Every book tells a little story of Natha.
+    </p>
+
+    <button class="create-button" id="createScrapbook">
+      + Create New Scrapbook
+    </button>
+
+    <h3 class="section-title">Our Memory Books</h3>
+
+    <section class="scrapbook-grid">
+      <button class="scrapbook-item" id="openFirstYear">
+        <div class="scrapbook-cover">
+          <span class="cover-small">Natha's First Chapter</span>
+          <span class="cover-title">My First Year</span>
+          <span class="cover-caption">365 days of little wonders ♡</span>
+        </div>
+        <div class="scrapbook-info">
+          <strong>My First Year</strong>
+          <span>21 November 2025 – 20 November 2026</span>
+        </div>
+      </button>
+    </section>
+  </main>
+
+  <footer>
+    Natha's Memory Book · Made with love
+  </footer>
+
+  <script src="./app.js"></script>
+
+</body>
+</html>
