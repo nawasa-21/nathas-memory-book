@@ -49,6 +49,12 @@ if (savedBook) {
     window.scrollTo(0, 0);
   }
 
+ 
+  // NAVIGATION MENU
+
+  const BRIDGE_URL =
+    "https://script.google.com/macros/s/AKfycbx4inXeuQ1r_1Ejmxr8_ZA2RhzJ3ftYLzXINjN2dcOw5sLAerv2Pb7gzCJOnbcxQIAgZA/exec?mode=bridge";
+
   document.querySelectorAll("[data-menu]").forEach(function (button) {
     button.addEventListener("click", function () {
 
@@ -56,12 +62,20 @@ if (savedBook) {
 
       if (menu === "Scrapbook") {
         showPage(scrapbookPage);
+
+      } else if (menu === "Foto" || menu === "Upload") {
+        window.location.href = BRIDGE_URL + "#photo";
+
+      } else if (menu === "Gallery") {
+        window.location.href = BRIDGE_URL + "#gallery";
+
       } else {
         showMessage(menu + " feature is coming soon ♡");
       }
 
     });
   });
+
 
   document.getElementById("backHome").addEventListener("click", function () {
     showPage(homePage);
