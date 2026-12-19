@@ -16,8 +16,27 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   ];
 
-  let currentPage = 0;
-  let currentDesign = "classic";
+let currentPage = 0;
+let currentDesign = "classic";
+
+// Memuat desain dan isi halaman yang pernah disimpan
+const savedBook = JSON.parse(
+  localStorage.getItem("nathaFirstYearDraft") || "null"
+);
+
+if (savedBook) {
+  currentDesign = savedBook.design || "classic";
+
+  if (Array.isArray(savedBook.pages) && savedBook.pages.length > 0) {
+    pages = savedBook.pages.map(function (page) {
+      return {
+        title: page.title || "A New Memory",
+        story: page.story || "",
+        photos: []
+      };
+    });
+  }
+}
 
   // NAVIGATION
 
@@ -249,8 +268,7 @@ document.addEventListener("DOMContentLoaded", function () {
       pages: pages.map(function (page) {
         return {
           title: page.title,
-          story: page.story,
-          photoCount: page.photos.length
+          story: page.story
         };
       })
     };
