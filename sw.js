@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "natha-memory-v1";
+const CACHE_NAME = "natha-memory-v2";  
 
 const APP_FILES = [
   "./",
